@@ -1,0 +1,19 @@
+// Bu bir yorum satırıdır
+#define PI 3.14
+
+int main() {
+    /* Bu da
+       çoklu satır 
+       yorumdur */
+    float r = 10.0;
+    float alan = PI * r * r; 
+    
+    if (alan > 100) {
+        alan = alan / 2; // inline yorum
+    } else {
+        alan = 0;
+    }
+    
+    char c = "a"; // String değil, karakter olmalı ama şimdilik string literal diyelim
+    return 0;
+}
